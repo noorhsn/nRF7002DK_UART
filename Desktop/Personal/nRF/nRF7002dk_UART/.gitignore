@@ -1,0 +1,32 @@
+# Build artifacts
+build/
+.vscode/
+.DS_Store
+
+# Editor and IDE files
+*.swp
+*.swo
+*~
+.idea/
+
+# Compiled Object files
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+
+# Archives
+*.a
+*.lib
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
